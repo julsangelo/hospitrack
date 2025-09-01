@@ -1,0 +1,20 @@
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/Users/JulsAngelo/AndroidStudioProjects/HospiTrack/app/src/main/res/drawable/button.xml" value="0.2890625" />
+        <entry key="..\:/Users/JulsAngelo/AndroidStudioProjects/HospiTrack/app/src/main/res/drawable/container.xml" value="0.1703125" />
+        <entry key="..\:/Users/JulsAngelo/AndroidStudioProjects/HospiTrack/app/src/main/res/layout/activity_info.xml" value="0.4234930448222566" />
+        <entry key="..\:/Users/JulsAngelo/AndroidStudioProjects/HospiTrack/app/src/main/res/layout/activity_main.xml" value="0.14270833333333333" />
+        <entry key="..\:/Users/JulsAngelo/AndroidStudioProjects/HospiTrack/app/src/main/res/layout/activity_maps.xml" value="0.14270833333333333" />
+      </map>
+    </option>
+  </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="jbr-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>
